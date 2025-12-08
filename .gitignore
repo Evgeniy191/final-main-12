@@ -1,0 +1,8 @@
+# Бинарные файлы
+parcel-app
+*.exe
+
+# IDE
+.idea/
+.vscode/
+*.swp
